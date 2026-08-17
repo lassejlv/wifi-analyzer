@@ -1,0 +1,8 @@
+.DS_Store
+/.codex/
+/DerivedData/
+/build/
+/dist/
+/xcuserdata/
+*.xcresult
+*.xcuserstate
